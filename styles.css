@@ -1,0 +1,17 @@
+#pnl-login {
+  background-color: var(--bs-purple);
+}
+
+input {
+  border-radius: 15px;
+  border: 1px solid var(--bs-gray-500);
+  padding: 2px 15px;
+}
+
+body {
+}
+
+img {
+  box-shadow: 0px 0px;
+}
+
